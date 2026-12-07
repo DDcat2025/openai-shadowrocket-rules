@@ -2,6 +2,6 @@
 # AUTHOR: DDcat2025
 # REPO: https://github.com/DDcat2025/openai-shadowrocket-rules
 # SOURCE: https://github.com/v2fly/domain-list-community
-# SOURCE-COMMIT: cca061b259b3da310271813086ec11da7b38ef0d
+# SOURCE-COMMIT: 3b638b55da25c985a89e9e00fe124030dea87eab
 # TOTAL: 1
 DOMAIN-KEYWORD,chatgpt-async-webps-prod-

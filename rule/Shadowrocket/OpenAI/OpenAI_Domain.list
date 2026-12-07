@@ -2,8 +2,8 @@
 # AUTHOR: DDcat2025
 # REPO: https://github.com/DDcat2025/openai-shadowrocket-rules
 # SOURCE: https://github.com/v2fly/domain-list-community
-# SOURCE-COMMIT: cca061b259b3da310271813086ec11da7b38ef0d
-# TOTAL: 24
+# SOURCE-COMMIT: 3b638b55da25c985a89e9e00fe124030dea87eab
+# TOTAL: 28
 .chat.com
 .chatgpt.com
 .chatgpt.livekit.cloud
@@ -16,9 +16,13 @@
 .openai.com
 .openai.com.cdn.cloudflare.net
 .openai.org
+.openaimerge.com
+.searchgpt.com
 .sora.com
 .turn.livekit.cloud
 browser-intake-datadoghq.com
+o207216.ingest.sentry.io
+o207216.ingest.us.sentry.io
 o33249.ingest.sentry.io
 o33249.ingest.us.sentry.io
 openai.qualtrics.com

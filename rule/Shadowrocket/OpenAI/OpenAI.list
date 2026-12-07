@@ -2,9 +2,9 @@
 # AUTHOR: DDcat2025
 # REPO: https://github.com/DDcat2025/openai-shadowrocket-rules
 # SOURCE: https://github.com/v2fly/domain-list-community
-# SOURCE-COMMIT: cca061b259b3da310271813086ec11da7b38ef0d
-# CORE: 25
-# TOTAL: 73
+# SOURCE-COMMIT: 3b638b55da25c985a89e9e00fe124030dea87eab
+# CORE: 29
+# TOTAL: 75
 DOMAIN-SUFFIX,chat.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,chatgpt.livekit.cloud
@@ -17,9 +17,13 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN,browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
@@ -44,7 +48,6 @@ DOMAIN,images.workoscdn.com
 DOMAIN,ios.chat.openai.com
 DOMAIN,js.intercomcdn.com
 DOMAIN,js.stripe.com
-DOMAIN,o207216.ingest.sentry.io
 DOMAIN,openai-api.arkoselabs.com
 DOMAIN,register.appattest.apple.com
 DOMAIN,rum.browser-intake-datadoghq.com
@@ -69,7 +72,6 @@ DOMAIN-SUFFIX,imgix.net
 DOMAIN-SUFFIX,intercom.io
 DOMAIN-SUFFIX,intercomcdn.com
 DOMAIN-SUFFIX,launchdarkly.com
-DOMAIN-SUFFIX,openaimerge.com
 DOMAIN-SUFFIX,segment.io
 DOMAIN-SUFFIX,sendgrid.net
 DOMAIN-SUFFIX,sentry.io

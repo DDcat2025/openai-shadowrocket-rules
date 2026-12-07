@@ -2,9 +2,9 @@
 # AUTHOR: DDcat2025
 # REPO: https://github.com/DDcat2025/openai-shadowrocket-rules
 # SOURCE: https://github.com/v2fly/domain-list-community
-# SOURCE-COMMIT: cca061b259b3da310271813086ec11da7b38ef0d
+# SOURCE-COMMIT: 3b638b55da25c985a89e9e00fe124030dea87eab
 # DESCRIPTION: Core plus exact official dependencies; excludes legacy broad provider suffixes.
-# TOTAL: 51
+# TOTAL: 54
 DOMAIN,android.chat.openai.com
 DOMAIN,auth0.openai.com
 DOMAIN,browser-intake-datadoghq.com
@@ -21,6 +21,7 @@ DOMAIN,ios.chat.openai.com
 DOMAIN,js.intercomcdn.com
 DOMAIN,js.stripe.com
 DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openai.qualtrics.com
@@ -54,5 +55,7 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
 DOMAIN-SUFFIX,openai.org
+DOMAIN-SUFFIX,openaimerge.com
+DOMAIN-SUFFIX,searchgpt.com
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,turn.livekit.cloud
