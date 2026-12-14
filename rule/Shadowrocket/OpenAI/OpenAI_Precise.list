@@ -2,7 +2,7 @@
 # AUTHOR: DDcat2025
 # REPO: https://github.com/DDcat2025/openai-shadowrocket-rules
 # SOURCE: https://github.com/v2fly/domain-list-community
-# SOURCE-COMMIT: 3b638b55da25c985a89e9e00fe124030dea87eab
+# SOURCE-COMMIT: de0da556efcedcde5a4f8e8499207418de689981
 # DESCRIPTION: Core plus exact official dependencies; excludes legacy broad provider suffixes.
 # TOTAL: 54
 DOMAIN,android.chat.openai.com
